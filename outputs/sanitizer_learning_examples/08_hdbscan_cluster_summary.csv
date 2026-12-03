@@ -1,0 +1,7 @@
+cluster_id,rows,mean_silhouette,eligible_small_cluster,keep_probability,removed_rows,poisoned_rows_EVALUATION_ONLY,removed_poisoned_EVALUATION_ONLY
+-1,2,-0.216794,True,0.808397,0,0,0
+0,4,1.000000,True,0.200000,3,4,3
+1,6,0.967551,True,0.216225,4,0,0
+2,18,0.861927,False,1.000000,0,0,0
+3,7,0.482153,True,0.458924,3,0,0
+4,3,0.589528,True,0.405236,1,0,0

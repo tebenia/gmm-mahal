@@ -1,0 +1,46 @@
+{
+  "data": "SYNTHETIC teaching example; not EMBER results",
+  "benign_labeled_rows": 40,
+  "clean_rows": 36,
+  "poisoned_rows": 4,
+  "hypothetical_full_train_rows": 80,
+  "explanation": "The full-training-row count is supplied only to resolve HDBSCAN size thresholds; the other 40 hypothetical malware rows are not supplied to any detector.",
+  "features": "Two preselected generic features; no SHAP computation or automatic feature discovery in this lesson",
+  "scaling": "MinMaxScaler(-1,1), matching project sanitizer input preprocessing",
+  "IF": {
+    "contamination": 0.1,
+    "random_state": 42,
+    "trees": 100,
+    "max_samples": 40
+  },
+  "spectral": {
+    "removal_percent": 10,
+    "oracle_poison_count": false,
+    "top_singular_vector": [
+      0.8174360990524292,
+      0.576019287109375
+    ],
+    "singular_values": [
+      5.018279075622559,
+      2.4020090103149414
+    ]
+  },
+  "HDBSCAN": {
+    "total_train_rows": 80,
+    "min_cluster_size": 3,
+    "min_cluster_percent": 0.5,
+    "min_samples": 2,
+    "min_samples_percent": 0.1,
+    "threshold_max_percent": 10.0,
+    "min_keep": 0.2,
+    "random_state": 42,
+    "score_mode": "severi_silhouette_min_keep",
+    "silhouette_status": "computed",
+    "count_base_rows": 80,
+    "threshold_max_size": 8,
+    "cluster_count_including_noise": 6,
+    "noise_rows": 2
+  },
+  "warning": "Toy IF contamination and spectral removal are 10%, not the paper's 2%. Toy HDBSCAN absolute cluster parameters are 3 and 2, not paper-derived percentages. Do not compare these toy rates to published results.",
+  "code_source": "src/defense/severi_detectors.py"
+}

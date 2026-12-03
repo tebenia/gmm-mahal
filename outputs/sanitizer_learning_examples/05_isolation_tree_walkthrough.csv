@@ -1,0 +1,17 @@
+sample_id,tree,step,feature,value,split_threshold,decision,rows_in_node
+B01,1,0,f2_scaled,-0.818301,-0.038834,left: value <= threshold,40
+B01,1,1,f2_scaled,-0.818301,-0.690444,left: value <= threshold,36
+B01,1,2,f2_scaled,-0.818301,-0.949938,right: value > threshold,31
+B01,1,3,f2_scaled,-0.818301,-0.877571,right: value > threshold,26
+B01,1,4,f2_scaled,-0.818301,-0.748652,left: value <= threshold,24
+B01,1,5,f2_scaled,-0.818301,-0.845130,right: value > threshold,18
+B01,1,6,LEAF,,,stop; extra path adjustment accounts for remaining rows,9
+B31,1,0,f2_scaled,-0.969935,-0.038834,left: value <= threshold,40
+B31,1,1,f2_scaled,-0.969935,-0.690444,left: value <= threshold,36
+B31,1,2,f2_scaled,-0.969935,-0.949938,left: value <= threshold,31
+B31,1,3,f2_scaled,-0.969935,-0.980981,right: value > threshold,5
+B31,1,4,f2_scaled,-0.969935,-0.967927,left: value <= threshold,3
+B31,1,5,f2_scaled,-0.969935,-0.973263,right: value > threshold,2
+B31,1,6,LEAF,,,stop; extra path adjustment accounts for remaining rows,1
+P01,1,0,f2_scaled,1.000000,-0.038834,right: value > threshold,40
+P01,1,1,LEAF,,,stop; extra path adjustment accounts for remaining rows,4

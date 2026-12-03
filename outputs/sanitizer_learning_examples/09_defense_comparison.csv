@@ -1,0 +1,4 @@
+method,total_poisoned_rows,total_clean_rows,removed_rows,removed_poisoned_rows,removed_clean_rows,poison_recall,clean_false_positive_rate,poison_recall_percent,clean_false_positive_percent,removal_precision_percent
+Isolation Forest,4,36,4,4,0,1.000000,0.000000,100.000000,0.000000,100.000000
+Spectral Signature,4,36,4,4,0,1.000000,0.000000,100.000000,0.000000,100.000000
+HDBSCAN Severi-style,4,36,11,3,8,0.750000,0.222222,75.000000,22.222222,27.272727

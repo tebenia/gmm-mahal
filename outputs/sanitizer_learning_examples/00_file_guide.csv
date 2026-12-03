@@ -1,0 +1,10 @@
+file,purpose
+01_benign_labeled_samples.csv,"Start here: 40 benign-labeled rows, f1/f2, plus evaluation-only poison labels."
+02_scaled_detector_inputs.csv,"The exact two columns passed to all three detectors, after MinMax scaling."
+03_preprocessing.csv,Feature min/max and the scaling formula.
+04_isolation_forest_scores.csv,"Mean adjusted path, actual forest anomaly score, threshold, and removal."
+05_isolation_tree_walkthrough.csv,"Follow real splits in the first tree for B01, B31 and P01."
+06_spectral_signature_calculation.csv,Centered coordinates -> top direction -> projection -> squared score -> removal.
+07_hdbscan_row_decisions.csv,Cluster geometry -> keep probability -> random draw -> actual removal decision.
+08_hdbscan_cluster_summary.csv,Small-cluster filtering can also remove a legitimate rare group.
+09_defense_comparison.csv,Counts and evaluation metrics calculated after the decisions.

@@ -17,3 +17,12 @@ logs/
 
 # Local machine-specific config.
 configs/local_paths.yaml
+
+# Generated chart-data directories, including suffixed folders at any depth.
+.chart-data*/
+.codex*/
+
+# Local papers and presentations.
+/open-lab/
+/paper/
+/tribudi/
